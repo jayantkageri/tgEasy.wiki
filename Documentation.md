@@ -57,7 +57,7 @@ async def start(client, message):
   - filter (`~pyrogram.filters`) **optional**:
     - Pyrogram Filters, hope you know about this, for Advanced usage. Use `and` for separating filters.
 
-# Example
+## Example
 ```python
 import pyrogram
 from tgEasy import tgClient
