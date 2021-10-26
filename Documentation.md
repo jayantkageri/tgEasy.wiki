@@ -80,7 +80,7 @@ async def start(client, message):
 async def data(client, CallbackQuery):
   await CallbackQuery.answer("Hello :)", show_alert=True)
 ```
-## `tgEasy.tgClient.adminsOnly`
+# `tgEasy.tgClient.adminsOnly`
 - A decorator for running the function only if the admin has the specified Rights.
 <!-- - If the admin is Anonymous Admin, it also checks his rights by making a Callback -->
 - We are Still Working on this to make it to check Rights for Anonymous Admins, Stay Tuned.
