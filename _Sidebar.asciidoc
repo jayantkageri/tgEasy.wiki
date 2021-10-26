@@ -1,0 +1,6 @@
+- > https://github.com/jayantkageri/tgEasy/wiki/Installation-Guide[Installation]
+- > https://github.com/jayantkageri/tgEasy/wiki/Configuration[Configuration]
+- > https://github.com/jayantkageri/tgEasy/wiki/Documentation[Documentation]
+- > https://pypi.org/project/tgEasy[PyPi]
+- > https://telegram.me/tgEasyNews[News]
+- > https://github.com/jayantkageri/tgEasy/releases[Latest Release]
