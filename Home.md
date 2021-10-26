@@ -1,4 +1,5 @@
 # tgEasy
+- [Installation](https://github.com/jayantkageri/tgEasy/wiki/Installation-Guide)
 - [Configuration](https://github.com/jayantkageri/tgEasy/wiki/Configuration)
 - [Documentation](https://github.com/jayantkageri/tgEasy/wiki/Documentation)
 - [PyPi](https://pypi.org/project/tgEasy)
