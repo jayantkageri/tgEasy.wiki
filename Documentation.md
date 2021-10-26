@@ -290,3 +290,5 @@ async def start(client, message):
   await send_typing(message)
   await message.reply_text("Hello")
 ```
+
+> [Back to Homepage](https://github.com/jayantkageri/tgEasy/wiki)
