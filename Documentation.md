@@ -1,3 +1,17 @@
+# Page Index
+- [tgEasy.tgClient](https://github.com/jayantkageri/tgEasy/wiki/Documentation#tgeasytgclient)
+- [tgEasy.tgClient.command](https://github.com/jayantkageri/tgEasy/wiki/Documentation#tgeasytgclientcommand)
+- [tgEasy.tgClient.callback](https://github.com/jayantkageri/tgEasy/wiki/Documentation#tgeasytgclientcallback)
+- [tgEasy.tgClient.adminsOnly](https://github.com/jayantkageri/tgEasy/wiki/Documentation#tgeasytgclientadminsonly)
+- [tgEasy.tgClient.run](https://github.com/jayantkageri/tgEasy/wiki/Documentation#tgeasytgclientrun)
+- [tgEasy.tgClient.runClients](https://github.com/jayantkageri/tgEasy/wiki/Documentation#tgeasytgclientrunclients)
+- [tgEasy.get_user](https://github.com/jayantkageri/tgEasy/wiki/Documentation#tgeasyget_user)
+- [tgEasy.get_user_adv](https://github.com/jayantkageri/tgEasy/wiki/Documentation#tgeasyget_user_adv)
+- [tgEasy.check_rights](https://github.com/jayantkageri/tgEasy/wiki/Documentation#tgeasycheck_rights)
+- [tgEasy.is_admin](https://github.com/jayantkageri/tgEasy/wiki/Documentation#tgeasyis_admin)
+- [tgEasy.handle_error](https://github.com/jayantkageri/tgEasy/wiki/Documentation#tgeasyhandle_error)
+- [tgEasy.send_typing](https://github.com/jayantkageri/tgEasy/wiki/Documentation#tgeasysend_typing)
+
 ## `tgEasy.tgClient`
 - A Class for Initialising the tgEasy and it's Methods, Types and Functions
 - Parameters:
