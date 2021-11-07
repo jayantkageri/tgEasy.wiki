@@ -4,7 +4,7 @@
 - [tgEasy.tgClient.callback](https://github.com/jayantkageri/tgEasy/wiki/Documentation#tgeasytgclientcallback)
 - [tgEasy.tgClient.adminsOnly](https://github.com/jayantkageri/tgEasy/wiki/Documentation#tgeasytgclientadminsonly)
 - [tgEasy.tgClient.run](https://github.com/jayantkageri/tgEasy/wiki/Documentation#tgeasytgclientrun)
-- [tgEasy.tgClient.runClients](https://github.com/jayantkageri/tgEasy/wiki/Documentation#tgeasttgclintrunclients)
+- [tgEasy.tgClient.runClients](https://github.com/jayantkageri/tgEasy/wiki/Documentation#tgeasytgclintrunclients)
 - [tgEasy.get_user](https://github.com/jayantkageri/tgEasy/wiki/Documentation#tgeasyget_user)
 - [tgEasy.get_user_adv](https://github.com/jayantkageri/tgEasy/wiki/Documentation#tgeasyget_user_adv)
 - [tgEasy.check_rights](https://github.com/jayantkageri/tgEasy/wiki/Documentation#tgeasycheck_rights)
@@ -132,7 +132,7 @@ app = tgClient(pyrogram.Client())
 app.run()
 ```
 
-## `tgEast.tgClint.runClients()`
+## `tgEasy.tgClint.runClients()`
 - Runs the Multiple `pyrogram.Client` of tgEasy by adding `tgEasy.tgClient.run()` in your main file and run.
 
 - This calls `pyrogram.Client.start()`, `pyrogram.idle()` and `pyrogram.Client.stop()`
