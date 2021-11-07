@@ -1,10 +1,10 @@
-# `tgEasy.tgClient`
+## `tgEasy.tgClient`
 - A Class for Initialising the tgEasy and it's Methods, Types and Functions
 - Parameters:
   - client (`pyrogram.Client`):
     - The Pyrogram Client
 
-## Example
+### Example
 ```python
 from tgEasy import tgClient
 from pyrogram import Client
@@ -32,7 +32,7 @@ app = tgClient(Client("my_account"))
   - filter (`~pyrogram.filters`) **optional**:
     - Pyrogram Filters, hope you know about this, for Advanced usage. By Default `~pyrogram.filters.edited` and this can't be changed. Use `and` for separating filters.
 
-## Example
+### Example
 ```python
 import pyrogram
 from tgEasy import tgClient
@@ -44,7 +44,7 @@ async def start(client, message):
     await message.reply_text(f"Hello {message.from_user.mention}")
 ```
 
-# `tgEasy.tgClient.callback`
+## `tgEasy.tgClient.callback`
 
 - A decorater to Register Callback Quiries in simple way and manage errors in that Function itself, alternative for `@pyrogram.Client.on_callback_query(pyrogram.filters.regex('^data.*'))`
 - Parameters:
@@ -57,7 +57,7 @@ async def start(client, message):
   - filter (`~pyrogram.filters`) **optional**:
     - Pyrogram Filters, hope you know about this, for Advanced usage. Use `and` for separating filters.
 
-## Example
+### Example
 ```python
 import pyrogram
 from tgEasy import tgClient
@@ -80,7 +80,7 @@ async def start(client, message):
 async def data(client, CallbackQuery):
   await CallbackQuery.answer("Hello :)", show_alert=True)
 ```
-# `tgEasy.tgClient.adminsOnly`
+## `tgEasy.tgClient.adminsOnly`
 - A decorator for running the function only if the admin has the specified Rights.
 <!-- - If the admin is Anonymous Admin, it also checks his rights by making a Callback -->
 - We are Still Working on this to make it to check Rights for Anonymous Admins, Stay Tuned.
@@ -91,7 +91,7 @@ async def data(client, CallbackQuery):
   - TRUST_ANON_ADMIN (bool) **optional**:
     - If User is Anonymous Admin also, It Runs the Function, By Default False
 
-## Example
+### Example
 ```python
 from tgEasy import tgClient
 import pyrogram
@@ -104,11 +104,11 @@ async def start(client, message):
     await message.reply_text(f"Hello Admin {message.from_user.mention}")
 ```
 
-# `tgEasy.tgClient.run()`
+## `tgEasy.tgClient.run()`
 - Runs the `pyrogram.Client` by adding `tgEasy.tgClient.run()` in your main file and run.
 
 - This calls `pyrogram.Client.start()`, `pyrogram.idle()` and `pyrogram.Client.stop()`
-## Example
+### Example
 ```python
 import pyrogram
 from tgEasy import tgClient
@@ -118,14 +118,14 @@ app = tgClient(pyrogram.Client())
 app.run()
 ```
 
-# `tgEast.tgClint.runClients()`
+## `tgEast.tgClint.runClients()`
 - Runs the Multiple `pyrogram.Client` of tgEasy by adding `tgEasy.tgClient.run()` in your main file and run.
 
 - This calls `pyrogram.Client.start()`, `pyrogram.idle()` and `pyrogram.Client.stop()`
 
 - Pass the tgEasy Clients in it.
 
-## Example
+### Example
 ```python
 from tgEasy import tgClient
 import pyrogram
@@ -135,7 +135,7 @@ app1 = tgClient(pyrogram.Client())
 
 tgClient.runClients(app, app1)
 ```
-# `tgEasy.get_user`
+## `tgEasy.get_user`
 - Gets a User from Message/RepliedMessageFromUser
 - Parameters:
   - m (`~pyrogram.types.Message` || `~pyrogram.types.CallbackQuery`)
@@ -143,7 +143,7 @@ tgClient.runClients(app, app1)
   - `pyrogram.types.User` on Success
   - `False` on Error
 
-## Example
+### Example
 ```python
 from tgEasy import get_user, tgClient
 import pyrogram
@@ -156,7 +156,7 @@ async def ban(client, message):
   user = await get_user(message)
   await message.chat.kick_member(user.id)
 ```
-# `tgEasy.get_user_adv`
+## `tgEasy.get_user_adv`
 - A Function to Get the User from the Message/CallbackQuery, If there is None arguments, returns the From User.
 - Parameters:
   - m (`pyrogram.types.Message` || `pyrogram.types.CallbackQuery`):
@@ -165,7 +165,7 @@ async def ban(client, message):
   - `pyrogram.types.User` on Success
   - `False` on Error
 
-## Example
+### Example
 ```python
 from tgEasy import get_user_adv
 import pyrogram
@@ -178,7 +178,7 @@ async def id(client, message):
   await message.reply_text(f"Your ID is `{user.id}`")
 ```
 
-# `tgEasy.check_rights`
+## `tgEasy.check_rights`
 - Checks the Rights of a User
 - This is a Helper Function for `adminsOnly`
 
@@ -199,7 +199,7 @@ async def id(client, message):
   - `True` if the User has the Right.
   - `False` if the User doesn't have the Right.
 
-## Example
+### Example
 ```python
 from tgEasy import tgClient, check_rights, get_user
 import pyrogram
@@ -213,7 +213,7 @@ async def ban(client, message):
   user = await get_user(message)
   await message.chat.kick_member(user.id)
 ```
-# `tgEasy.is_admin`
+## `tgEasy.is_admin`
 - A Functions to Check if the User is Admin or not
 
 - Parameters:
@@ -229,7 +229,7 @@ async def ban(client, message):
 - Returns:
     - `True` if the User is Admin.
     - `False` if the User is't Admin.
-## Example
+### Example
 ```python
 from tgEasy import tgClient, is_admin, adminsOnly
 import pyrogram
@@ -244,7 +244,7 @@ async def ban(client, message):
     await message.chat.kick_member((await get_user(message)).id)
     await message.reply_text("User has been Banned.")
 ```
-# `tgEasy.handle_error`
+## `tgEasy.handle_error`
 - A Function to Handle the Errors in Functions.
 - This Sends the Error Log to the Log Group and Replies Sorry Message for the Users.
 - This is a Helper for all of the functions for handling Errors.
@@ -256,7 +256,7 @@ async def ban(client, message):
   - m (`pyrogram.types.Message` or `pyrogram.types.CallbackQuery`):
     - The Message or Callback Query where the Error occurred.
 
-## Example
+### Example
 ```python
 from tgEasy import tgClient, handle_error
 import pyrogram
@@ -271,14 +271,14 @@ async def start(client, message):
     return await handle_error(e, message)
 ```
 
-# `tgEasy.send_typing`
+## `tgEasy.send_typing`
 - A Function to Send the Typing Status to the Chat.
 
 - Parameters:
   - m (`pyrogram.types.Message` || `pyrogram.types.CallbackQuery`):
     - Message or Callbackquery.
 
-## Example
+### Example
 ```python
 from tgEasy import tgClinet, send_typing
 import pyrogram
