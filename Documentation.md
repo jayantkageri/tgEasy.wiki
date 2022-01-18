@@ -102,7 +102,7 @@ async def data(client, CallbackQuery):
     - Permission which the User must have to use the Functions
 - 
   - TRUST_ANON_ADMIN (bool) **optional**:
-    - If User is Anonymous Admin also, It Runs the Function, By Default False
+    - If the user is an Anonymous Admin, then it bypasses his right check.
 
 ### Example
 ```python
