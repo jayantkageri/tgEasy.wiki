@@ -11,6 +11,7 @@
 - [tgEasy.is_admin](https://github.com/jayantkageri/tgEasy/wiki/Documentation#tgeasyis_admin)
 - [tgEasy.handle_error](https://github.com/jayantkageri/tgEasy/wiki/Documentation#tgeasyhandle_error)
 - [tgEasy.send_typing](https://github.com/jayantkageri/tgEasy/wiki/Documentation#tgeasysend_typing)
+- [tgClient.__client__](https://github.com/jayantkageri/tgEasy/wiki/Documentation#tgClient__client__)
 
 ## `tgEasy.tgClient`
 - A Class for Initialising the tgEasy and it's Methods, Types and Functions
@@ -306,6 +307,16 @@ app = tgClient(pyrogram.Client())
 async def start(client, message):
   await send_typing(message)
   await message.reply_text("Hello")
+```
+
+## `tgClient.__client__`
+- To access `pyrogram.Client` of the `tgClient`.
+- Returns:
+  - pyrogram.Client
+
+### Example
+```python
+print(tgClient.__client__) -> Client()
 ```
 
 > [Back to Homepage](https://github.com/jayantkageri/tgEasy/wiki)
