@@ -42,6 +42,10 @@ app = tgClient(Client("my_account"))
 
   - self_only (bool) **optional**:
     - If True, the command will only be executed if the Bot is Admin in the Chat, By Default False
+
+  - handler (list) **optional**:
+    - If set, the command will be handled by the specified Handler, By Default `Config.HANDLERS`.
+
   
   - filter (`~pyrogram.filters`) **optional**:
     - Pyrogram Filters, hope you know about this, for Advanced usage. By Default `~pyrogram.filters.edited` and this can't be changed. Use `and` for separating filters.
